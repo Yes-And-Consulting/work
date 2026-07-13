@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d2368"/>
+      <stop offset="1" stop-color="#07184a"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <g fill="none" stroke="#d8ff38">
+    <circle cx="1180" cy="450" r="90" opacity="0.9" stroke-width="2"/>
+    <circle cx="1180" cy="450" r="210" opacity="0.55" stroke-width="1.5"/>
+    <circle cx="1180" cy="450" r="330" opacity="0.32" stroke-width="1.5"/>
+    <circle cx="1180" cy="450" r="450" opacity="0.16" stroke-width="1.5"/>
+    <line x1="1180" y1="60" x2="1180" y2="840" opacity="0.5" stroke-width="1.5"/>
+    <line x1="760" y1="450" x2="1600" y2="450" opacity="0.5" stroke-width="1.5"/>
+  </g>
+  <circle cx="1180" cy="450" r="7" fill="#d8ff38"/>
+  <g fill="#d8ff38">
+    <circle cx="220" cy="180" r="4" opacity="0.85"/>
+    <circle cx="120" cy="360" r="3" opacity="0.6"/>
+    <circle cx="300" cy="520" r="5" opacity="0.75"/>
+    <circle cx="160" cy="700" r="3.5" opacity="0.55"/>
+    <circle cx="430" cy="260" r="3" opacity="0.5"/>
+    <circle cx="480" cy="640" r="4" opacity="0.65"/>
+    <circle cx="60" cy="540" r="3" opacity="0.4"/>
+  </g>
+  <text x="80" y="820" font-family="Arial, Helvetica, sans-serif" font-size="26" letter-spacing="4" fill="#c9d1ee" opacity="0.7">WESTSHORE · JAN&#8211;JUL 2026</text>
+</svg>

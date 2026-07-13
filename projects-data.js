@@ -1,5 +1,18 @@
 const projects = [
   {
+    "slug": "royal-roads-pacifican",
+    "title": "Royal Roads University × PacifiCan",
+    "date": "July 2026",
+    "categories": [
+      "Research",
+      "Facilitation",
+      "Service Design",
+      "Project Management"
+    ],
+    "image": "images/royal-roads-pacifican/hero.svg",
+    "excerpt": "A regional economic development study charting a role for Royal Roads as convener, connector, catalyst, and capacity-builder in the Westshore."
+  },
+  {
     "slug": "bc-gov-citizen-application-portal",
     "title": "BC Gov \u2013 Citizen Application Portal",
     "date": "May 6, 2025",
